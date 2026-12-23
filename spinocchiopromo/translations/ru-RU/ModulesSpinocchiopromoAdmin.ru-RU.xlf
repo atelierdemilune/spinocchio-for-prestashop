@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/spinocchiopromo/spinocchiopromo.php" source-language="en-US" target-language="ru-RU" datatype="plaintext">
+    <body>
+      <trans-unit id="481aee9a23b6a183fe1fe1eea87836f7">
+        <source>Spinocchio promotional wheel</source>
+        <target>Промоколесо Spinocchio</target>
+      </trans-unit>
+      <trans-unit id="877cdc086707b88ef67f55cae90f9c28">
+        <source>Adds your Spinocchio wheel to your store and signs each customer's identity, so that attempts are counted per customer.</source>
+        <target>Добавляет колесо Spinocchio в ваш магазин и подписывает данные каждого покупателя, чтобы попытки считались для каждого отдельно.</target>
+      </trans-unit>
+      <trans-unit id="455a607c7bc88d6735fc9ae837827ea8">
+        <source>The settings of the wheel, including the signing secret, will be deleted.</source>
+        <target>Настройки колеса будут удалены вместе с секретом подписи.</target>
+      </trans-unit>
+      <trans-unit id="9e2af102ee36a0bd06974dc9db98d8d8">
+        <source>The wheel is not displayed yet: enter the campaign ID and the signing secret.</source>
+        <target>Колесо пока не отображается: введите идентификатор кампании и секрет подписи.</target>
+      </trans-unit>
+      <trans-unit id="e41469aee1a0cd03da86e8ad0e642115">
+        <source>This campaign ID is not valid. Copy it from the Spinocchio console.</source>
+        <target>Неверный идентификатор кампании. Скопируйте его из консоли Spinocchio.</target>
+      </trans-unit>
+      <trans-unit id="029065ffdca54280000b0c035ce42217">
+        <source>This signing secret is not valid: it must have 64 characters.</source>
+        <target>Неверный секрет подписи: в нём должно быть 64 символа.</target>
+      </trans-unit>
+      <trans-unit id="3fab8aeea1898a11a1d97de7b2813dc4">
+        <source>Each campaign has its own secret: enter the one for the new campaign.</source>
+        <target>У каждой кампании свой секрет: введите секрет новой кампании.</target>
+      </trans-unit>
+      <trans-unit id="3bc70646102254a4b3e0c8a56b24e2bd">
+        <source>The campaign already saved (%campaign%) was kept with its secret.</source>
+        <target>Ранее сохранённая кампания (%campaign%) и её секрет оставлены без изменений.</target>
+      </trans-unit>
+      <trans-unit id="f38f5974cdc23279ffe6d203641a8bdf">
+        <source>Settings updated.</source>
+        <target>Настройки обновлены.</target>
+      </trans-unit>
+      <trans-unit id="7b19b37e7fc3dfe3c3e1ad5b84c7f565">
+        <source>Home page</source>
+        <target>Главная страница</target>
+      </trans-unit>
+      <trans-unit id="c5ec6c41f805afe18e4a0ce25810f830">
+        <source>Below the cart</source>
+        <target>Под корзиной</target>
+      </trans-unit>
+      <trans-unit id="75bc0a9003e8f4116be04863c885e1d2">
+        <source>After an order</source>
+        <target>После заказа</target>
+      </trans-unit>
+      <trans-unit id="35f62b4168836c3f91d9fafad57250a2">
+        <source>Above the footer, on every page</source>
+        <target>Над подвалом сайта, на всех страницах</target>
+      </trans-unit>
+      <trans-unit id="6ba1f8d2a2870ad43363e4f5fc07266d">
+        <source>Only where I write the shortcode</source>
+        <target>Только там, где я вставлю шорткод</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>Настройки</target>
+      </trans-unit>
+      <trans-unit id="0eb2c9dcc3ee41eaf1cbc2f7d4425d84">
+        <source>Copy the campaign ID and the signing secret from the Spinocchio console, then add this domain to the allowed domains of the campaign: %domain%</source>
+        <target>Скопируйте идентификатор кампании и секрет подписи из консоли Spinocchio, затем добавьте этот домен в список разрешённых доменов кампании: %domain%</target>
+      </trans-unit>
+      <trans-unit id="c9a1a96212c82bd18e23415e4939de1c">
+        <source>Campaign ID</source>
+        <target>Идентификатор кампании</target>
+      </trans-unit>
+      <trans-unit id="6ba5ab09fb8f1e50e1cd8cd8a5211a40">
+        <source>Signing secret</source>
+        <target>Секрет подписи</target>
+      </trans-unit>
+      <trans-unit id="301aab8187fa617af3da81ad0d3f675e">
+        <source>A secret is saved. Leave this field empty to keep it.</source>
+        <target>Секрет сохранён. Оставьте поле пустым, чтобы не менять его.</target>
+      </trans-unit>
+      <trans-unit id="50eef936a394a98dc4a9e67406c375df">
+        <source>It stays on your server and is never sent to your customers.</source>
+        <target>Он остаётся на вашем сервере и никогда не передаётся покупателям.</target>
+      </trans-unit>
+      <trans-unit id="a47347ada4bc750fb661c90cc7de0e48">
+        <source>Where to show the wheel</source>
+        <target>Где показывать колесо</target>
+      </trans-unit>
+      <trans-unit id="04d2ae833920cabacc28006a8caa1978">
+        <source>In any case, %shortcode% shows the wheel in a page created under Design, Pages.</source>
+        <target>В любом случае %shortcode% показывает колесо на странице, созданной в разделе «Дизайн», «Страницы».</target>
+      </trans-unit>
+      <trans-unit id="809d6a0ade97185907b5c248bf3316d0">
+        <source>Message for visitors who are not logged in</source>
+        <target>Сообщение для посетителей, которые не вошли в аккаунт</target>
+      </trans-unit>
+      <trans-unit id="9631ad0872663b57c453ac22cfac04da">
+        <source>Leave empty for the default message.</source>
+        <target>Оставьте пустым, чтобы использовать стандартное сообщение.</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Сохранить</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

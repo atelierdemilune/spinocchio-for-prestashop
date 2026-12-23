@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/spinocchiopromo/spinocchiopromo.php" source-language="en-US" target-language="hi-IN" datatype="plaintext">
+    <body>
+      <trans-unit id="481aee9a23b6a183fe1fe1eea87836f7">
+        <source>Spinocchio promotional wheel</source>
+        <target>Spinocchio प्रोमो व्हील</target>
+      </trans-unit>
+      <trans-unit id="877cdc086707b88ef67f55cae90f9c28">
+        <source>Adds your Spinocchio wheel to your store and signs each customer's identity, so that attempts are counted per customer.</source>
+        <target>आपके स्टोर में Spinocchio व्हील जोड़ता है और हर ग्राहक की पहचान पर हस्ताक्षर करता है, ताकि कोशिशें हर ग्राहक के हिसाब से गिनी जाएँ।</target>
+      </trans-unit>
+      <trans-unit id="455a607c7bc88d6735fc9ae837827ea8">
+        <source>The settings of the wheel, including the signing secret, will be deleted.</source>
+        <target>व्हील की सेटिंग मिटा दी जाएँगी, हस्ताक्षर कुंजी भी।</target>
+      </trans-unit>
+      <trans-unit id="9e2af102ee36a0bd06974dc9db98d8d8">
+        <source>The wheel is not displayed yet: enter the campaign ID and the signing secret.</source>
+        <target>व्हील अभी नहीं दिख रहा है: अभियान आईडी और हस्ताक्षर कुंजी डालें।</target>
+      </trans-unit>
+      <trans-unit id="e41469aee1a0cd03da86e8ad0e642115">
+        <source>This campaign ID is not valid. Copy it from the Spinocchio console.</source>
+        <target>यह अभियान आईडी मान्य नहीं है। इसे Spinocchio कंसोल से कॉपी करें।</target>
+      </trans-unit>
+      <trans-unit id="029065ffdca54280000b0c035ce42217">
+        <source>This signing secret is not valid: it must have 64 characters.</source>
+        <target>यह हस्ताक्षर कुंजी मान्य नहीं है: इसमें 64 अक्षर होने चाहिए।</target>
+      </trans-unit>
+      <trans-unit id="3fab8aeea1898a11a1d97de7b2813dc4">
+        <source>Each campaign has its own secret: enter the one for the new campaign.</source>
+        <target>हर अभियान की अपनी कुंजी होती है: नए अभियान की कुंजी डालें।</target>
+      </trans-unit>
+      <trans-unit id="3bc70646102254a4b3e0c8a56b24e2bd">
+        <source>The campaign already saved (%campaign%) was kept with its secret.</source>
+        <target>पहले से सहेजा गया अभियान (%campaign%) और उसकी कुंजी बरकरार हैं।</target>
+      </trans-unit>
+      <trans-unit id="f38f5974cdc23279ffe6d203641a8bdf">
+        <source>Settings updated.</source>
+        <target>सेटिंग अपडेट हो गईं।</target>
+      </trans-unit>
+      <trans-unit id="7b19b37e7fc3dfe3c3e1ad5b84c7f565">
+        <source>Home page</source>
+        <target>होम पेज</target>
+      </trans-unit>
+      <trans-unit id="c5ec6c41f805afe18e4a0ce25810f830">
+        <source>Below the cart</source>
+        <target>कार्ट के नीचे</target>
+      </trans-unit>
+      <trans-unit id="75bc0a9003e8f4116be04863c885e1d2">
+        <source>After an order</source>
+        <target>ऑर्डर के बाद</target>
+      </trans-unit>
+      <trans-unit id="35f62b4168836c3f91d9fafad57250a2">
+        <source>Above the footer, on every page</source>
+        <target>फ़ुटर के ऊपर, हर पेज पर</target>
+      </trans-unit>
+      <trans-unit id="6ba1f8d2a2870ad43363e4f5fc07266d">
+        <source>Only where I write the shortcode</source>
+        <target>सिर्फ़ वहाँ, जहाँ मैं शॉर्टकोड लिखूँ</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>सेटिंग</target>
+      </trans-unit>
+      <trans-unit id="0eb2c9dcc3ee41eaf1cbc2f7d4425d84">
+        <source>Copy the campaign ID and the signing secret from the Spinocchio console, then add this domain to the allowed domains of the campaign: %domain%</source>
+        <target>Spinocchio कंसोल से अभियान आईडी और हस्ताक्षर कुंजी कॉपी करें, फिर इस डोमेन को अभियान के अनुमत डोमेन में जोड़ें: %domain%</target>
+      </trans-unit>
+      <trans-unit id="c9a1a96212c82bd18e23415e4939de1c">
+        <source>Campaign ID</source>
+        <target>अभियान आईडी</target>
+      </trans-unit>
+      <trans-unit id="6ba5ab09fb8f1e50e1cd8cd8a5211a40">
+        <source>Signing secret</source>
+        <target>हस्ताक्षर कुंजी</target>
+      </trans-unit>
+      <trans-unit id="301aab8187fa617af3da81ad0d3f675e">
+        <source>A secret is saved. Leave this field empty to keep it.</source>
+        <target>एक कुंजी सहेजी हुई है। उसे रखने के लिए यह फ़ील्ड खाली छोड़ें।</target>
+      </trans-unit>
+      <trans-unit id="50eef936a394a98dc4a9e67406c375df">
+        <source>It stays on your server and is never sent to your customers.</source>
+        <target>यह आपके सर्वर पर ही रहती है और ग्राहकों को कभी नहीं भेजी जाती।</target>
+      </trans-unit>
+      <trans-unit id="a47347ada4bc750fb661c90cc7de0e48">
+        <source>Where to show the wheel</source>
+        <target>व्हील कहाँ दिखाएँ</target>
+      </trans-unit>
+      <trans-unit id="04d2ae833920cabacc28006a8caa1978">
+        <source>In any case, %shortcode% shows the wheel in a page created under Design, Pages.</source>
+        <target>जो भी जगह चुनें, “Design”, “पृष्ठ” में बनाए गए पेज पर %shortcode% लिखने से व्हील दिखता है।</target>
+      </trans-unit>
+      <trans-unit id="809d6a0ade97185907b5c248bf3316d0">
+        <source>Message for visitors who are not logged in</source>
+        <target>लॉग-इन न करने वाले विज़िटर के लिए संदेश</target>
+      </trans-unit>
+      <trans-unit id="9631ad0872663b57c453ac22cfac04da">
+        <source>Leave empty for the default message.</source>
+        <target>डिफ़ॉल्ट संदेश के लिए खाली छोड़ें।</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>सहेजें</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

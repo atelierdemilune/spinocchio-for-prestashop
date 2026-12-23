@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/spinocchiopromo/views/templates/hook/wheel.tpl" source-language="en-US" target-language="tr-TR" datatype="plaintext">
+    <body>
+      <trans-unit id="7d607d9eeaef596edd049e3b01e3c41c">
+        <source>Promotional wheel</source>
+        <target>Promosyon çarkı</target>
+      </trans-unit>
+      <trans-unit id="fa905251452a55c65e090ae503962a3c">
+        <source>Log in to your account to spin the wheel.</source>
+        <target>Çarkı çevirmek için hesabınıza giriş yapın.</target>
+      </trans-unit>
+      <trans-unit id="bffe9a3c9a7e00ba00a11749e022d911">
+        <source>Log in</source>
+        <target>Giriş yap</target>
+      </trans-unit>
+      <trans-unit id="97a714478b47cfeaee47a60f26f9106e">
+        <source>This code cannot be combined with the one already in your cart.</source>
+        <target>Bu kod, sepetinizdeki kodla birlikte kullanılamaz.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

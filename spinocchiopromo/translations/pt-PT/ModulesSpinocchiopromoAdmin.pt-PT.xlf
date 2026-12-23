@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/spinocchiopromo/spinocchiopromo.php" source-language="en-US" target-language="pt-PT" datatype="plaintext">
+    <body>
+      <trans-unit id="481aee9a23b6a183fe1fe1eea87836f7">
+        <source>Spinocchio promotional wheel</source>
+        <target>Roleta promocional Spinocchio</target>
+      </trans-unit>
+      <trans-unit id="877cdc086707b88ef67f55cae90f9c28">
+        <source>Adds your Spinocchio wheel to your store and signs each customer's identity, so that attempts are counted per customer.</source>
+        <target>Adiciona a sua roleta Spinocchio à loja e assina a identidade de cada cliente, para que as tentativas sejam contadas por cliente.</target>
+      </trans-unit>
+      <trans-unit id="455a607c7bc88d6735fc9ae837827ea8">
+        <source>The settings of the wheel, including the signing secret, will be deleted.</source>
+        <target>As definições da roleta serão eliminadas, incluindo o segredo de assinatura.</target>
+      </trans-unit>
+      <trans-unit id="9e2af102ee36a0bd06974dc9db98d8d8">
+        <source>The wheel is not displayed yet: enter the campaign ID and the signing secret.</source>
+        <target>A roleta ainda não aparece: introduza o identificador da campanha e o segredo de assinatura.</target>
+      </trans-unit>
+      <trans-unit id="e41469aee1a0cd03da86e8ad0e642115">
+        <source>This campaign ID is not valid. Copy it from the Spinocchio console.</source>
+        <target>Este identificador da campanha não é válido. Copie-o da consola do Spinocchio.</target>
+      </trans-unit>
+      <trans-unit id="029065ffdca54280000b0c035ce42217">
+        <source>This signing secret is not valid: it must have 64 characters.</source>
+        <target>Este segredo de assinatura não é válido: deve ter 64 caracteres.</target>
+      </trans-unit>
+      <trans-unit id="3fab8aeea1898a11a1d97de7b2813dc4">
+        <source>Each campaign has its own secret: enter the one for the new campaign.</source>
+        <target>Cada campanha tem o seu próprio segredo: introduza o da nova campanha.</target>
+      </trans-unit>
+      <trans-unit id="3bc70646102254a4b3e0c8a56b24e2bd">
+        <source>The campaign already saved (%campaign%) was kept with its secret.</source>
+        <target>A campanha já guardada (%campaign%) foi mantida com o respetivo segredo.</target>
+      </trans-unit>
+      <trans-unit id="f38f5974cdc23279ffe6d203641a8bdf">
+        <source>Settings updated.</source>
+        <target>Definições atualizadas.</target>
+      </trans-unit>
+      <trans-unit id="7b19b37e7fc3dfe3c3e1ad5b84c7f565">
+        <source>Home page</source>
+        <target>Página inicial</target>
+      </trans-unit>
+      <trans-unit id="c5ec6c41f805afe18e4a0ce25810f830">
+        <source>Below the cart</source>
+        <target>Abaixo do carrinho</target>
+      </trans-unit>
+      <trans-unit id="75bc0a9003e8f4116be04863c885e1d2">
+        <source>After an order</source>
+        <target>Depois de uma encomenda</target>
+      </trans-unit>
+      <trans-unit id="35f62b4168836c3f91d9fafad57250a2">
+        <source>Above the footer, on every page</source>
+        <target>Acima do rodapé, em todas as páginas</target>
+      </trans-unit>
+      <trans-unit id="6ba1f8d2a2870ad43363e4f5fc07266d">
+        <source>Only where I write the shortcode</source>
+        <target>Só onde eu escrever o shortcode</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>Definições</target>
+      </trans-unit>
+      <trans-unit id="0eb2c9dcc3ee41eaf1cbc2f7d4425d84">
+        <source>Copy the campaign ID and the signing secret from the Spinocchio console, then add this domain to the allowed domains of the campaign: %domain%</source>
+        <target>Copie o identificador da campanha e o segredo de assinatura da consola do Spinocchio e adicione este domínio aos domínios autorizados da campanha: %domain%</target>
+      </trans-unit>
+      <trans-unit id="c9a1a96212c82bd18e23415e4939de1c">
+        <source>Campaign ID</source>
+        <target>Identificador da campanha</target>
+      </trans-unit>
+      <trans-unit id="6ba5ab09fb8f1e50e1cd8cd8a5211a40">
+        <source>Signing secret</source>
+        <target>Segredo de assinatura</target>
+      </trans-unit>
+      <trans-unit id="301aab8187fa617af3da81ad0d3f675e">
+        <source>A secret is saved. Leave this field empty to keep it.</source>
+        <target>Já existe um segredo guardado. Deixe este campo vazio para o manter.</target>
+      </trans-unit>
+      <trans-unit id="50eef936a394a98dc4a9e67406c375df">
+        <source>It stays on your server and is never sent to your customers.</source>
+        <target>Fica no seu servidor e nunca é enviado aos seus clientes.</target>
+      </trans-unit>
+      <trans-unit id="a47347ada4bc750fb661c90cc7de0e48">
+        <source>Where to show the wheel</source>
+        <target>Onde mostrar a roleta</target>
+      </trans-unit>
+      <trans-unit id="04d2ae833920cabacc28006a8caa1978">
+        <source>In any case, %shortcode% shows the wheel in a page created under Design, Pages.</source>
+        <target>Em qualquer caso, %shortcode% mostra a roleta numa página criada em Design, Páginas.</target>
+      </trans-unit>
+      <trans-unit id="809d6a0ade97185907b5c248bf3316d0">
+        <source>Message for visitors who are not logged in</source>
+        <target>Mensagem para visitantes sem sessão iniciada</target>
+      </trans-unit>
+      <trans-unit id="9631ad0872663b57c453ac22cfac04da">
+        <source>Leave empty for the default message.</source>
+        <target>Deixe vazio para usar a mensagem predefinida.</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Guardar</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

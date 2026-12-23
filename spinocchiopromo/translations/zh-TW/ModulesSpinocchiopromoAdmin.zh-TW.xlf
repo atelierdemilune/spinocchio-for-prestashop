@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/spinocchiopromo/spinocchiopromo.php" source-language="en-US" target-language="zh-TW" datatype="plaintext">
+    <body>
+      <trans-unit id="481aee9a23b6a183fe1fe1eea87836f7">
+        <source>Spinocchio promotional wheel</source>
+        <target>Spinocchio 促銷轉盤</target>
+      </trans-unit>
+      <trans-unit id="877cdc086707b88ef67f55cae90f9c28">
+        <source>Adds your Spinocchio wheel to your store and signs each customer's identity, so that attempts are counted per customer.</source>
+        <target>將您的 Spinocchio 轉盤加入商店，並為每位顧客的身分簽章，讓抽獎次數依顧客計算。</target>
+      </trans-unit>
+      <trans-unit id="455a607c7bc88d6735fc9ae837827ea8">
+        <source>The settings of the wheel, including the signing secret, will be deleted.</source>
+        <target>轉盤的設定將被刪除，包括簽章密鑰。</target>
+      </trans-unit>
+      <trans-unit id="9e2af102ee36a0bd06974dc9db98d8d8">
+        <source>The wheel is not displayed yet: enter the campaign ID and the signing secret.</source>
+        <target>轉盤尚未顯示：請輸入活動 ID 和簽章密鑰。</target>
+      </trans-unit>
+      <trans-unit id="e41469aee1a0cd03da86e8ad0e642115">
+        <source>This campaign ID is not valid. Copy it from the Spinocchio console.</source>
+        <target>此活動 ID 無效。請從 Spinocchio 主控台複製。</target>
+      </trans-unit>
+      <trans-unit id="029065ffdca54280000b0c035ce42217">
+        <source>This signing secret is not valid: it must have 64 characters.</source>
+        <target>此簽章密鑰無效：應為 64 個字元。</target>
+      </trans-unit>
+      <trans-unit id="3fab8aeea1898a11a1d97de7b2813dc4">
+        <source>Each campaign has its own secret: enter the one for the new campaign.</source>
+        <target>每個活動都有自己的密鑰：請輸入新活動的密鑰。</target>
+      </trans-unit>
+      <trans-unit id="3bc70646102254a4b3e0c8a56b24e2bd">
+        <source>The campaign already saved (%campaign%) was kept with its secret.</source>
+        <target>已保留先前儲存的活動（%campaign%）及其密鑰。</target>
+      </trans-unit>
+      <trans-unit id="f38f5974cdc23279ffe6d203641a8bdf">
+        <source>Settings updated.</source>
+        <target>設定已更新。</target>
+      </trans-unit>
+      <trans-unit id="7b19b37e7fc3dfe3c3e1ad5b84c7f565">
+        <source>Home page</source>
+        <target>首頁</target>
+      </trans-unit>
+      <trans-unit id="c5ec6c41f805afe18e4a0ce25810f830">
+        <source>Below the cart</source>
+        <target>購物車下方</target>
+      </trans-unit>
+      <trans-unit id="75bc0a9003e8f4116be04863c885e1d2">
+        <source>After an order</source>
+        <target>下單之後</target>
+      </trans-unit>
+      <trans-unit id="35f62b4168836c3f91d9fafad57250a2">
+        <source>Above the footer, on every page</source>
+        <target>頁尾上方，在每個頁面顯示</target>
+      </trans-unit>
+      <trans-unit id="6ba1f8d2a2870ad43363e4f5fc07266d">
+        <source>Only where I write the shortcode</source>
+        <target>僅在我寫入短代碼的位置</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>設定</target>
+      </trans-unit>
+      <trans-unit id="0eb2c9dcc3ee41eaf1cbc2f7d4425d84">
+        <source>Copy the campaign ID and the signing secret from the Spinocchio console, then add this domain to the allowed domains of the campaign: %domain%</source>
+        <target>從 Spinocchio 主控台複製活動 ID 和簽章密鑰，然後將此網域加入活動的「允許的網域」：%domain%</target>
+      </trans-unit>
+      <trans-unit id="c9a1a96212c82bd18e23415e4939de1c">
+        <source>Campaign ID</source>
+        <target>活動 ID</target>
+      </trans-unit>
+      <trans-unit id="6ba5ab09fb8f1e50e1cd8cd8a5211a40">
+        <source>Signing secret</source>
+        <target>簽章密鑰</target>
+      </trans-unit>
+      <trans-unit id="301aab8187fa617af3da81ad0d3f675e">
+        <source>A secret is saved. Leave this field empty to keep it.</source>
+        <target>密鑰已儲存。如要保留，請將此欄位留空。</target>
+      </trans-unit>
+      <trans-unit id="50eef936a394a98dc4a9e67406c375df">
+        <source>It stays on your server and is never sent to your customers.</source>
+        <target>密鑰只儲存在您的伺服器上，絕不會傳送給顧客。</target>
+      </trans-unit>
+      <trans-unit id="a47347ada4bc750fb661c90cc7de0e48">
+        <source>Where to show the wheel</source>
+        <target>轉盤顯示在哪裡</target>
+      </trans-unit>
+      <trans-unit id="04d2ae833920cabacc28006a8caa1978">
+        <source>In any case, %shortcode% shows the wheel in a page created under Design, Pages.</source>
+        <target>無論選擇哪個位置，在「設計」「網頁」中建立的頁面裡寫入 %shortcode%，都會顯示轉盤。</target>
+      </trans-unit>
+      <trans-unit id="809d6a0ade97185907b5c248bf3316d0">
+        <source>Message for visitors who are not logged in</source>
+        <target>向未登入訪客顯示的訊息</target>
+      </trans-unit>
+      <trans-unit id="9631ad0872663b57c453ac22cfac04da">
+        <source>Leave empty for the default message.</source>
+        <target>留空則使用預設訊息。</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>儲存</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

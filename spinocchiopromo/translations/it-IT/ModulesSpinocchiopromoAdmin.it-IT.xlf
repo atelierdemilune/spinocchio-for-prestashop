@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/spinocchiopromo/spinocchiopromo.php" source-language="en-US" target-language="it-IT" datatype="plaintext">
+    <body>
+      <trans-unit id="481aee9a23b6a183fe1fe1eea87836f7">
+        <source>Spinocchio promotional wheel</source>
+        <target>Ruota promozionale Spinocchio</target>
+      </trans-unit>
+      <trans-unit id="877cdc086707b88ef67f55cae90f9c28">
+        <source>Adds your Spinocchio wheel to your store and signs each customer's identity, so that attempts are counted per customer.</source>
+        <target>Aggiunge la tua ruota Spinocchio al negozio e firma l’identità di ogni cliente, così i tentativi si contano per cliente.</target>
+      </trans-unit>
+      <trans-unit id="455a607c7bc88d6735fc9ae837827ea8">
+        <source>The settings of the wheel, including the signing secret, will be deleted.</source>
+        <target>Le impostazioni della ruota verranno eliminate, segreto di firma compreso.</target>
+      </trans-unit>
+      <trans-unit id="9e2af102ee36a0bd06974dc9db98d8d8">
+        <source>The wheel is not displayed yet: enter the campaign ID and the signing secret.</source>
+        <target>La ruota non è ancora visibile: inserisci l’identificativo della campagna e il segreto di firma.</target>
+      </trans-unit>
+      <trans-unit id="e41469aee1a0cd03da86e8ad0e642115">
+        <source>This campaign ID is not valid. Copy it from the Spinocchio console.</source>
+        <target>Questo identificativo della campagna non è valido. Copialo dalla console Spinocchio.</target>
+      </trans-unit>
+      <trans-unit id="029065ffdca54280000b0c035ce42217">
+        <source>This signing secret is not valid: it must have 64 characters.</source>
+        <target>Questo segreto di firma non è valido: deve avere 64 caratteri.</target>
+      </trans-unit>
+      <trans-unit id="3fab8aeea1898a11a1d97de7b2813dc4">
+        <source>Each campaign has its own secret: enter the one for the new campaign.</source>
+        <target>Ogni campagna ha il proprio segreto: inserisci quello della nuova campagna.</target>
+      </trans-unit>
+      <trans-unit id="3bc70646102254a4b3e0c8a56b24e2bd">
+        <source>The campaign already saved (%campaign%) was kept with its secret.</source>
+        <target>È stata mantenuta la campagna già salvata (%campaign%), con il suo segreto.</target>
+      </trans-unit>
+      <trans-unit id="f38f5974cdc23279ffe6d203641a8bdf">
+        <source>Settings updated.</source>
+        <target>Impostazioni aggiornate.</target>
+      </trans-unit>
+      <trans-unit id="7b19b37e7fc3dfe3c3e1ad5b84c7f565">
+        <source>Home page</source>
+        <target>Pagina iniziale</target>
+      </trans-unit>
+      <trans-unit id="c5ec6c41f805afe18e4a0ce25810f830">
+        <source>Below the cart</source>
+        <target>Sotto il carrello</target>
+      </trans-unit>
+      <trans-unit id="75bc0a9003e8f4116be04863c885e1d2">
+        <source>After an order</source>
+        <target>Dopo un ordine</target>
+      </trans-unit>
+      <trans-unit id="35f62b4168836c3f91d9fafad57250a2">
+        <source>Above the footer, on every page</source>
+        <target>Sopra il piè di pagina, in tutte le pagine</target>
+      </trans-unit>
+      <trans-unit id="6ba1f8d2a2870ad43363e4f5fc07266d">
+        <source>Only where I write the shortcode</source>
+        <target>Solo dove scrivo lo shortcode</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>Impostazioni</target>
+      </trans-unit>
+      <trans-unit id="0eb2c9dcc3ee41eaf1cbc2f7d4425d84">
+        <source>Copy the campaign ID and the signing secret from the Spinocchio console, then add this domain to the allowed domains of the campaign: %domain%</source>
+        <target>Copia l’identificativo della campagna e il segreto di firma dalla console Spinocchio, poi aggiungi questo dominio ai domini autorizzati della campagna: %domain%</target>
+      </trans-unit>
+      <trans-unit id="c9a1a96212c82bd18e23415e4939de1c">
+        <source>Campaign ID</source>
+        <target>Identificativo della campagna</target>
+      </trans-unit>
+      <trans-unit id="6ba5ab09fb8f1e50e1cd8cd8a5211a40">
+        <source>Signing secret</source>
+        <target>Segreto di firma</target>
+      </trans-unit>
+      <trans-unit id="301aab8187fa617af3da81ad0d3f675e">
+        <source>A secret is saved. Leave this field empty to keep it.</source>
+        <target>Un segreto è già salvato. Lascia vuoto questo campo per mantenerlo.</target>
+      </trans-unit>
+      <trans-unit id="50eef936a394a98dc4a9e67406c375df">
+        <source>It stays on your server and is never sent to your customers.</source>
+        <target>Resta sul tuo server e non viene mai inviato ai tuoi clienti.</target>
+      </trans-unit>
+      <trans-unit id="a47347ada4bc750fb661c90cc7de0e48">
+        <source>Where to show the wheel</source>
+        <target>Dove mostrare la ruota</target>
+      </trans-unit>
+      <trans-unit id="04d2ae833920cabacc28006a8caa1978">
+        <source>In any case, %shortcode% shows the wheel in a page created under Design, Pages.</source>
+        <target>In ogni caso, %shortcode% mostra la ruota in una pagina creata in Design, Pagine.</target>
+      </trans-unit>
+      <trans-unit id="809d6a0ade97185907b5c248bf3316d0">
+        <source>Message for visitors who are not logged in</source>
+        <target>Messaggio per i visitatori che non hanno effettuato l’accesso</target>
+      </trans-unit>
+      <trans-unit id="9631ad0872663b57c453ac22cfac04da">
+        <source>Leave empty for the default message.</source>
+        <target>Lascia vuoto per usare il messaggio predefinito.</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Salva</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

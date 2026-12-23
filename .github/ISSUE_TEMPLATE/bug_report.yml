@@ -1,0 +1,28 @@
+name: Bug in the module
+description: Something does not work as described. English or French.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste your signing secret, your webservice key or customer data.**
+        For a security issue, write to bonjour@atelierdemilune.com instead.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Module, PrestaShop, PHP and theme.
+      placeholder: Module 1.1.1, PrestaShop 9.0, PHP 8.4, Hummingbird
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did, what happened, what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Error message or screenshot
+      description: The debug mode of PrestaShop (Advanced Parameters, Performance) often shows more.

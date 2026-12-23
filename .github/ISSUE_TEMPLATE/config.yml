@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, subscription or console
+    url: https://www.spinocchio.com/contact
+    about: For anything that is not the module itself.
