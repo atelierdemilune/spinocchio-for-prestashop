@@ -12,7 +12,7 @@ body:
     attributes:
       label: Versions
       description: Module, PrestaShop, PHP and theme.
-      placeholder: Module 1.1.1, PrestaShop 9.0, PHP 8.4, Hummingbird
+      placeholder: Module 1.2.0, PrestaShop 9.0, PHP 8.4, Hummingbird
     validations:
       required: true
   - type: textarea

@@ -24,7 +24,9 @@ If an error page appears instead of the wheel, the domain is not among the allow
 
 ## External service
 
-This module relies on Spinocchio (https://www.spinocchio.com). Where you place the wheel, and only for logged-in customers, the browser loads `https://www.spinocchio.com/embed/promo.js`, which shows the wheel in a frame.
+This module relies on Spinocchio (https://www.spinocchio.com). Where you place the wheel, and only for logged-in customers, the browser loads `https://www.spinocchio.com/embed/promo.js`, which shows the wheel in a frame. When the campaign opens in a window or a drawer, the frame is loaded only once it opens, and the scripts shown to visitors who are not logged in come from your store.
+
+Every five minutes at most, your server asks `www.spinocchio.com` how the campaign is displayed. It sends the campaign ID and the language of the page, and nothing about the visitor. With a window or a drawer, the browser remembers that it was closed, so as not to reopen by itself for seven days, and the code that was won, until the end of the visit.
 
 Spinocchio receives the campaign ID, the language of the page, the address of your site, the customer's PrestaShop ID, the time and a signature, as well as the IP address and browser information sent with any web page. The name, the email address, the orders and the contents of the cart are never sent. The signing secret stays on your server. The privacy policy says what is kept, and for how long.
 
@@ -37,6 +39,11 @@ Spinocchio receives the campaign ID, the language of the page, the address of yo
 - Define `SPINOCCHIO_PROMO_URL` in `config/defines_custom.inc.php` to use another Spinocchio instance.
 
 ## Changelog
+
+### 1.2.0
+
+- The wheel can open in a window, or in a drawer that shows half of it. Choose the format in the Spinocchio console. To offer it everywhere, choose the placement above the footer: nothing opens during checkout.
+- Your server asks Spinocchio for the format of the campaign, with the campaign ID and the language only.
 
 ### 1.1.1
 

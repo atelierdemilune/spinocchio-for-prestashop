@@ -2,7 +2,7 @@
 <module>
     <name>spinocchiopromo</name>
     <displayName><![CDATA[Spinocchio promotional wheel]]></displayName>
-    <version><![CDATA[1.1.1]]></version>
+    <version><![CDATA[1.2.0]]></version>
     <description><![CDATA[Adds your Spinocchio wheel to your store and signs each customer's identity, so that attempts are counted per customer.]]></description>
     <author><![CDATA[Atelier Demi-Lune]]></author>
     <tab><![CDATA[pricing_promotion]]></tab>

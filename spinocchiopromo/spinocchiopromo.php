@@ -16,6 +16,7 @@ if (!defined('_PS_VERSION_')) {
 defined('SPINOCCHIO_PROMO_URL') || define('SPINOCCHIO_PROMO_URL', 'https://www.spinocchio.com');
 
 require_once __DIR__ . '/src/credentials.php';
+require_once __DIR__ . '/src/display.php';
 require_once __DIR__ . '/src/signature.php';
 
 class Spinocchiopromo extends Module implements PrestaShop\PrestaShop\Core\Module\WidgetInterface
@@ -24,6 +25,10 @@ class Spinocchiopromo extends Module implements PrestaShop\PrestaShop\Core\Modul
     const SECRET = 'SPINOCCHIOPROMO_SECRET';
     const PLACEMENT = 'SPINOCCHIOPROMO_PLACEMENT';
     const MESSAGE = 'SPINOCCHIOPROMO_MESSAGE';
+    const DISPLAY = 'SPINOCCHIOPROMO_DISPLAY';
+
+    /** A change of format in the console is seen after this delay at most, in seconds. */
+    const DISPLAY_LIFETIME = 300;
 
     const SHORTCODE = '[spinocchio_promo]';
 
@@ -37,7 +42,7 @@ class Spinocchiopromo extends Module implements PrestaShop\PrestaShop\Core\Modul
     {
         $this->name = 'spinocchiopromo';
         $this->tab = 'pricing_promotion';
-        $this->version = '1.1.1';
+        $this->version = '1.2.0';
         $this->author = 'Atelier Demi-Lune';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -67,7 +72,7 @@ class Spinocchiopromo extends Module implements PrestaShop\PrestaShop\Core\Modul
 
     public function uninstall()
     {
-        foreach ([self::CAMPAIGN, self::SECRET, self::PLACEMENT, self::MESSAGE] as $key) {
+        foreach ([self::CAMPAIGN, self::SECRET, self::PLACEMENT, self::MESSAGE, self::DISPLAY] as $key) {
             Configuration::deleteByName($key);
         }
 
@@ -117,6 +122,9 @@ class Spinocchiopromo extends Module implements PrestaShop\PrestaShop\Core\Modul
         if ($errors && '' !== $saved['campaign'] && '' !== $saved['secret']) {
             $errors[] = $this->trans('The campaign already saved (%campaign%) was kept with its secret.', ['%campaign%' => $saved['campaign']], 'Modules.Spinocchiopromo.Admin');
         }
+
+        // The merchant has just changed something: the current format must be seen.
+        Configuration::deleteByName(self::DISPLAY);
 
         $messages = [];
         foreach (Language::getIDs(false) as $languageId) {
@@ -254,8 +262,11 @@ class Spinocchiopromo extends Module implements PrestaShop\PrestaShop\Core\Modul
         }
         // The wheel carries the signed identity of one customer: a cached page would give it
         // to the next ones. The invitation is not cached either: it would ask customers who
-        // are already logged in to log in.
-        $this->forbidPageCache();
+        // are already logged in to log in. In a window or a drawer, it can be on every page,
+        // and says nothing about anyone: taking the whole store out of the cache would cost more.
+        if ('guest' !== $variables['template']) {
+            $this->forbidPageCache();
+        }
         $this->smarty->assign('spinocchio', $variables);
 
         return $this->fetch('module:' . $this->name . '/views/templates/hook/' . $variables['template'] . '.tpl');
@@ -271,10 +282,19 @@ class Spinocchiopromo extends Module implements PrestaShop\PrestaShop\Core\Modul
         if ('' === $campaign || '' === $secret) {
             return [];
         }
+        $display = $this->wheelDisplay($campaign);
+        if ($display && ('NONE' === $display['mode'] || $this->context->controller instanceof OrderController)) {
+            // The campaign is closed, or the customer is paying: nothing should open.
+            return [];
+        }
         // A guest order does not log anyone in: `isLogged` takes that into account.
         if (!$this->context->customer || !$this->context->customer->isLogged()) {
             return [
-                'template' => 'invitation',
+                'template' => $display ? 'guest' : 'invitation',
+                'campaign_id' => $campaign,
+                'display' => (string) json_encode($display),
+                'scripts' => $this->_path . 'views/js/',
+                'version' => $this->version,
                 'login_url' => $this->loginUrl(),
                 'message' => (string) Configuration::get(self::MESSAGE, $this->context->language->id),
                 'container' => $this->isEdgeToEdge($hookName),
@@ -291,8 +311,6 @@ class Spinocchiopromo extends Module implements PrestaShop\PrestaShop\Core\Modul
         }
 
         $issuedAt = time();
-        // The full code, such as pt-BR: the short one is "br" for Brazilian Portuguese.
-        $locale = Tools::substr((string) $this->context->language->locale, 0, 2);
 
         return [
             'template' => 'wheel',
@@ -300,9 +318,53 @@ class Spinocchiopromo extends Module implements PrestaShop\PrestaShop\Core\Modul
             'player_id' => $playerId,
             'issued_at' => $issuedAt,
             'signature' => spinocchiopromo_sign($campaign, $playerId, $issuedAt, $secret),
-            'locale' => in_array($locale, self::LOCALES, true) ? $locale : '',
+            'locale' => $this->wheelLocale(),
+            // An empty format spares the browser a question: the wheel goes in the page.
+            'display' => (string) json_encode($display ? $display : ['mode' => 'PAGE']),
             'script_url' => rtrim(SPINOCCHIO_PROMO_URL, '/') . '/embed/promo.js',
         ];
+    }
+
+    /**
+     * Language of the page, when the wheel can be displayed in it.
+     */
+    private function wheelLocale()
+    {
+        // The full code, such as pt-BR: the short one is "br" for Brazilian Portuguese.
+        $locale = Tools::substr((string) $this->context->language->locale, 0, 2);
+
+        return in_array($locale, self::LOCALES, true) ? $locale : '';
+    }
+
+    /**
+     * Format chosen in the console, or null for a wheel displayed in the page.
+     *
+     * The server of the store asks for it, with the campaign ID and the language only. The
+     * answer is kept for a few minutes, failures included: pages must not wait for it.
+     *
+     * @return array<string, mixed>|null
+     */
+    private function wheelDisplay($campaign)
+    {
+        $locale = $this->wheelLocale();
+        $key = md5($campaign . '|' . $locale . '|' . $this->version);
+        $saved = json_decode((string) Configuration::getGlobalValue(self::DISPLAY), true);
+        $saved = is_array($saved) ? $saved : [];
+        if (isset($saved[$key]['at']) && time() - (int) $saved[$key]['at'] < self::DISPLAY_LIFETIME) {
+            return spinocchiopromo_display($saved[$key]['data']);
+        }
+        $url = rtrim(SPINOCCHIO_PROMO_URL, '/') . '/api/promo/v1/campaigns/' . rawurlencode($campaign) . '/display?locale=' . $locale;
+        $context = stream_context_create(['http' => ['timeout' => 3, 'user_agent' => 'spinocchiopromo/' . $this->version]]);
+        $answer = json_decode((string) Tools::file_get_contents($url, false, $context, 3), true);
+        $display = spinocchiopromo_display(is_array($answer) && isset($answer['data']) ? $answer['data'] : null);
+        // Older answers go away with the campaign or the version they came from.
+        $saved = array_filter($saved, function ($entry) {
+            return isset($entry['at']) && time() - (int) $entry['at'] < self::DISPLAY_LIFETIME;
+        });
+        $saved[$key] = ['at' => time(), 'data' => $display];
+        Configuration::updateGlobalValue(self::DISPLAY, (string) json_encode($saved));
+
+        return $display;
     }
 
     /**

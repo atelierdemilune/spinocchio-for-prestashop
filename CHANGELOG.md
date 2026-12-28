@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0
+
+- The wheel can open in a window, or in a drawer that shows half of it. Choose the format in the Spinocchio console. To offer it everywhere, choose the placement above the footer: nothing opens during checkout.
+- Your server asks Spinocchio for the format of the campaign, with the campaign ID and the language only.
+
 ## 1.1.1
 
 - The comments in the code are in English.
