@@ -7,7 +7,7 @@ Ce module affiche une roue cadeau [Spinocchio](https://www.spinocchio.com/fr/pro
 > [!IMPORTANT]
 > **Un abonnement Spinocchio est nécessaire : formule Gold ou Team.** Le module est gratuit, mais il ne fonctionne qu’avec le service Spinocchio, qui héberge la roue, tire les lots et remet les codes. Voir la [page Tarifs](https://www.spinocchio.com/fr/pricing).
 
-![La roue dans une page de la boutique, pour un client connecté](docs/images/wheel-fr.png)
+![La roue dans une page de la boutique, sur ordinateur et sur téléphone](docs/images/wheel-fr.png)
 
 ## Ce qu’il fait
 
@@ -20,11 +20,11 @@ Ce module affiche une roue cadeau [Spinocchio](https://www.spinocchio.com/fr/pro
 
 Les réglages et les textes lus par vos clients sont disponibles en allemand, anglais, arabe, chinois (simplifié et traditionnel), espagnol, français, hindi, italien, japonais, portugais (Brésil et Portugal), russe et turc. Dans une autre langue, ils s’affichent en anglais.
 
-![L’invitation montrée aux visiteurs non connectés](docs/images/invitation-fr.png)
-
 | Le lot et son code | La réduction dans le panier |
 | --- | --- |
 | ![Le lot et le code promo après un lancer](docs/images/prize-fr.png) | ![La réduction dans le panier PrestaShop](docs/images/cart-fr.png) |
+
+![Six roues : Black Friday, Noël, couleurs d’une marque, romance, soldes d’été et luxe](docs/images/themes-fr.png)
 
 ## Compatibilité
 

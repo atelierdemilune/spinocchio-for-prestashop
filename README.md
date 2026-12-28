@@ -7,7 +7,7 @@ This module shows a [Spinocchio](https://www.spinocchio.com/promo-wheel/prestash
 > [!IMPORTANT]
 > **A Spinocchio subscription is required: Gold or Team plan.** The module is free, but it only works with the Spinocchio service, which hosts the wheel, picks the prizes and gives out the codes. See the [Pricing page](https://www.spinocchio.com/pricing).
 
-![The wheel on a page of the store, for a logged-in customer](docs/images/wheel-en.png)
+![The wheel on a store page, on a computer and on a phone](docs/images/wheel-en.png)
 
 ## What it does
 
@@ -20,11 +20,11 @@ This module shows a [Spinocchio](https://www.spinocchio.com/promo-wheel/prestash
 
 The settings and the texts read by your customers are available in Arabic, Chinese (simplified and traditional), English, French, German, Hindi, Italian, Japanese, Portuguese (Brazil and Portugal), Russian, Spanish and Turkish. In another language, they appear in English.
 
-![The invitation shown to visitors who are not logged in](docs/images/invitation-en.png)
-
 | The prize and its code | The discount in the cart |
 | --- | --- |
 | ![The prize and the discount code after a spin](docs/images/prize-en.png) | ![The discount in the PrestaShop cart](docs/images/cart-en.png) |
+
+![Six wheels: Black Friday, Christmas, brand colors, romance, summer sale and luxury](docs/images/themes-en.png)
 
 ## Compatibility
 
